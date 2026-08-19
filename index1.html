@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest - Online Store</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+         
+  </div>
+  <img src="logo.jpg" alt="Logo"  height="70" class="d-inline-block align-text-top"ms-auto>
+        <div class="container">
+            
+            <a class="navbar-brand fw-bold placeholder " href="#">ShopNest</a>
+                
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li>
+                        
+                    </li>
+                </ul>
+                <form class="d-flex" role="search" action="/search" method="GET">
+        <input class="form-control me-2" type="search" name="query" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+        <a class="nav-link btn btn-primary text-white position-relative ms-lg-5 px-3" href="#"></a>
+              <i class="bi bi-cart5 me-2"></i> Cart
+              <span class="position-absolute top-10 start-100 translate-middle badge rounded-pill bg-danger">
+                3</span>
+      </form>
+      
+      
+            </div>
+        
+        </div>
+        
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-success text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Welcome to ShopNest</h1>
+            <p class="lead">Find your favorite products at the best prices.</p>
+            <a href="#products" class="btn btn-light btn-lg text-primary fw-bold mt-2">Shop Now</a>
+        </div>
+        
+    </header>
+
+    <!-- Product Grid Section -->
+    <section id="products" class="container py-5">
+        <h2 class="text-center mb-4 fw-bold">Featured Products</h2>
+        <div class="row g-4">
+            <!-- Product Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="watch.jpg" class="card-img-top" alt="Product">
+                    <div class="fs-4">
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-half text-warning"></i>
+  <i class="bi bi-star text-secondary"></i>
+  <span class="ms-2 text-muted fs-6">(4.5 / 5)</span>
+</div>
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Stylish Watch</h5>
+                        <p class="card-text text-muted">A classic minimalist watch for daily wear.</p>
+                        <span class="fw-bold text-primary mb-3">$49.00</span>
+                        <button class="btn btn-outline-dark mt-auto">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="shoes.jpg" class="card-img-top" alt="Product">
+                    <div class="fs-4">
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-half text-warning"></i>
+  <i class="bi bi-star text-secondary"></i>
+  <span class="ms-2 text-muted fs-6">(4/ 5)</span>
+</div>
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Running Shoes</h5>
+                        <p class="card-text text-muted">Lightweight and comfortable sports shoes.</p>
+                        <span class="fw-bold text-primary mb-3">$79.00</span>
+                        <button class="btn btn-outline-dark mt-auto">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="backpack.jpg" class="card-img-top" alt="Product">
+                    <div class="fs-4">
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-half text-warning"></i>
+  <i class="bi bi-star text-secondary"></i>
+  <span class="ms-2 text-muted fs-6">(3.5 / 5)</span>
+</div>
+
+                    <div class="card-body d-flex align-items-center flex-column">
+                        <h5 class="card-title">Leather Backpack</h5>
+                        <p class="card-text text-muted">Durable and spacious everyday backpack.</p>
+                        <span class="fw-bold text-primary mb-3">$59.00</span>
+                        <button class="btn btn-outline-dark mt-auto">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+             <!-- Product Card 4 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="wallet.jpg" class="card-img-top" alt="Product">
+                    <div class="fs-4">
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-half text-warning"></i>
+  <i class="bi bi-star text-secondary"></i>
+  <span class="ms-2 text-muted fs-6">(4.5 / 5)</span>
+</div>
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">wallet</h5>
+                        <p class="card-text text-muted">saftey and secure everyday .</p>
+                        <span class="fw-bold text-primary mb-3">$59.00</span>
+                        <button class="btn btn-outline-dark mt-auto">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+             <!-- Product Card 5 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="perfume.jpg" class="card-img-top" alt="Product">
+                    <div class="fs-4">
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-fill text-warning"></i>
+  <i class="bi bi-star-half text-warning"></i>
+  <i class="bi bi-star text-secondary"></i>
+  <span class="ms-2 text-muted fs-6">(3.5 / 5)</span>
+</div>
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">perfume</h5>
+                        <p class="card-text text-muted">essential for grooming and good smell.</p>
+                        <span class="fw-bold text-primary mb-3">$59.00</span>
+                        
+                    <div class="text-warning mb-2 small">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <span class="text-muted ms-1"></span>
+              </div>
+                        <button class="btn btn-outline-dark mt-auto">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+             <!-- Product Card 6 -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                   <img src="office.jpg" class="card-img-top" alt="Product">
+                   
+   
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">office products</h5>
+                        <p class="card-text text-muted">most wanted and useful.</p>
+                       <span class="fw-bold fs-5 mb-3">$199.99</span>
+                        <div class="text-warning mb-2 small">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+                <span class="text-muted ms-1"></span>
+              </div>
+                <button class="btn btn-outline-dark mt-auto"> Add to cart</button>
+  <!-- 4 Filled Stars and 1 Empty Star for a 4/5 rating -->
+  
+</div>
+</div>
+</div>
+        
+    </section>
+
+    <!-- Footer -->
+   <footer class="bg-dark text-white pt-5 pb-4">
+  <div class="container text-center text-md-start">
+    <div class="row text-center text-md-start">
+      
+      <!-- Column 1: Brand Info -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">ShopNest</h5>
+        <p>Your one-stop destination for trendy and affordable lifestyle products. Shop smart, live better.</p>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Products</h5>
+        <p><a href="#" class="text-white text-decoration-none">Electronics</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Apparel</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Home Decor</a></p>
+      </div>
+
+      <!-- Column 3: Contact Info -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+        <p><i class="fas fa-home mr-3"></i> Coimbatore, Tamil Nadu, India</p>
+        <p><i class="fas fa-envelope mr-3"></i> support@shopnest.com</p>
+      </div>
+    </div>
+    <hr class="mb-4">
+
+    <!-- Copyright Row -->
+    <div class="row align-items-center">
+      <div class="col-md-7 col-lg-8">
+        <p>© 2026 ShopNest. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
